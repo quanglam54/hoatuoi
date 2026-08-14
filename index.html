@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoa Tươi – Điện hoa tươi, giao nhanh 90 phút nội thành</title>
+<meta name="description" content="Đặt hoa bó, giỏ hoa, kệ khai trương và hoa viếng. Ảnh thật gửi trước khi giao, giao nhanh 90 phút nội thành, xuất hoá đơn VAT.">
+<meta name="theme-color" content="#E4467E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+</head>
+<body>
+
+<!-- ============ TOPBAR ============ -->
+<div class="topbar">
+  <div class="container">
+    <ul>
+      <li><span data-icon="truck"></span> Miễn phí giao nội thành</li>
+      <li><span data-icon="clock"></span> Giao gấp trong 90 phút</li>
+      <li><span data-icon="doc"></span> Xuất hoá đơn VAT trong 30 phút</li>
+    </ul>
+    <ul>
+      <li><a data-href="zalo" href="#"><span data-icon="chat" style="display:inline-block;width:15px"></span> Chat Zalo</a></li>
+      <li><span data-icon="clock"></span> 07:00 – 21:00 tất cả các ngày</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="header-main">
+    <div class="container header-row">
+      <a class="logo" href="index.html" aria-label="Hoa Tươi - trang chủ">
+        <svg class="logo-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M24 30c0 8 3 14 3 14s-9-1-12-6" stroke="#5F9070" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M27 34c4-5 10-6 10-6s-1 6-5 8-5-2-5-2z" fill="#7FA88A"/>
+          <g>
+            <ellipse cx="24" cy="14" rx="6.4" ry="9" fill="#FBA5C4"/>
+            <ellipse cx="24" cy="14" rx="6.4" ry="9" fill="#F2749F" transform="rotate(60 24 14)"/>
+            <ellipse cx="24" cy="14" rx="6.4" ry="9" fill="#FFCEDF" transform="rotate(120 24 14)"/>
+            <ellipse cx="24" cy="14" rx="6.4" ry="9" fill="#E4467E" opacity=".55" transform="rotate(30 24 14)"/>
+            <circle cx="24" cy="14" r="3.2" fill="#FFD166"/>
+          </g>
+        </svg>
+        <span class="logo-text">Hoa Tươi<span>Điện hoa toàn quốc</span></span>
+      </a>
+
+      <form class="search" data-search-form role="search">
+        <input type="search" placeholder="Nhập mã mẫu hoa, ví dụ N175…" aria-label="Tìm mẫu hoa">
+        <button type="submit" aria-label="Tìm"><span data-icon="search" style="display:grid"></span></button>
+      </form>
+
+      <div class="header-actions">
+        <a class="contact-chip chip-zalo" data-href="zalo" href="#">
+          <span class="ci" data-icon="chat"></span>
+          <span><small>Nhắn tin nhanh</small><strong>Chat Zalo</strong></span>
+        </a>
+        <a class="contact-chip chip-phone" data-href="tel" href="#">
+          <span class="ci" data-icon="phone"></span>
+          <span><small>Hotline đặt hoa</small><strong data-shop="phone">0968 551 321</strong></span>
+        </a>
+        <button class="icon-btn theme-toggle" data-theme-toggle aria-label="Đổi giao diện sáng/tối">
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10z"/></svg>
+        </button>
+        <button class="icon-btn" data-open-cart aria-label="Đơn hàng của bạn">
+          <span data-icon="cart" style="display:grid"></span>
+          <span class="badge" data-cart-count style="display:none">0</span>
+        </button>
+        <button class="icon-btn burger" data-open-nav aria-label="Mở menu">
+          <span data-icon="menu" style="display:grid"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="header-nav" aria-label="Danh mục chính">
+    <div class="container">
+      <ul class="nav-list">
+        <li><a href="index.html" aria-current="page">Trang chủ</a></li>
+        <li><a href="danh-muc.html?cat=hoa-bo">Hoa bó</a></li>
+        <li><a href="danh-muc.html?cat=gio-hoa">Giỏ hoa</a></li>
+        <li><a href="danh-muc.html?cat=hoa-khai-truong">Hoa khai trương</a></li>
+        <li><a href="danh-muc.html?cat=hoa-vieng">Hoa viếng</a></li>
+        <li><a href="#quy-trinh">Quy trình</a></li>
+        <li><a href="#lien-he">Liên hệ</a></li>
+      </ul>
+      <span class="nav-note"><span data-icon="camera"></span> Gửi ảnh thành phẩm trước khi giao</span>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="pill"><span data-icon="flower" style="display:grid;width:16px;color:var(--brand)"></span> Điện hoa tươi mỗi ngày</span>
+      <h1>Gửi trọn yêu thương<br>bằng <em>đoá hoa tươi</em></h1>
+      <p class="lead">Hoa bó, giỏ hoa, kệ khai trương và hoa viếng — cắm theo đơn mỗi sáng, gửi ảnh thật để bạn duyệt, giao tận tay trong 90 phút.</p>
+      <div class="hero-cta">
+        <a class="btn btn--lg" data-href="tel" href="#"><span data-icon="phone" style="display:grid;width:18px"></span> Gọi đặt hoa <span data-shop="phone">0968 551 321</span></a>
+        <a class="btn btn--ghost btn--lg" href="#bo-suu-tap">Xem mẫu hoa <span data-icon="arrow" style="display:grid;width:18px"></span></a>
+      </div>
+      <div class="hero-proof">
+        <div><span data-icon="check"></span> Ảnh thật trước khi giao</div>
+        <div><span data-icon="check"></span> Hoa nhập mới mỗi sáng</div>
+        <div><span data-icon="check"></span> Xuất hoá đơn VAT</div>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="hero-frame" id="heroArt"></div>
+      <div class="float-card fc-1">
+        <span data-icon="clock"></span>
+        <span>90 phút<small>Giao nội thành</small></span>
+      </div>
+      <div class="float-card fc-2">
+        <span data-icon="camera"></span>
+        <span>Ảnh thật<small>Duyệt trước khi giao</small></span>
+      </div>
+      <div class="float-card fc-3">
+        <span data-icon="star" style="color:var(--gold-400)"></span>
+        <span>4.9/5<small>Từ 1.200+ đơn hàng</small></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ USP ============ -->
+<section class="usp">
+  <div class="container grid cols-4">
+    <div class="usp-item" data-reveal><span class="ic" data-icon="doc"></span><div><h3>Xuất hoá đơn VAT</h3><p>Gửi thông tin, có hoá đơn trong 30 phút.</p></div></div>
+    <div class="usp-item" data-reveal><span class="ic" data-icon="truck"></span><div><h3>Miễn phí giao hoa</h3><p>Áp dụng toàn bộ khu vực nội thành.</p></div></div>
+    <div class="usp-item" data-reveal><span class="ic" data-icon="clock"></span><div><h3>Nhận đơn gấp</h3><p>Cắm và giao chỉ trong 90 phút.</p></div></div>
+    <div class="usp-item" data-reveal><span class="ic" data-icon="brush"></span><div><h3>Thiết kế riêng</h3><p>Mẫu theo yêu cầu, đúng ngân sách.</p></div></div>
+  </div>
+</section>
+
+<!-- ============ DANH MỤC ============ -->
+<section class="section" id="bo-suu-tap">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Bộ sưu tập</span>
+      <h2>Chọn hoa theo từng dịp</h2>
+      <div class="divider"></div>
+      <p>Mỗi dịp một ngôn ngữ hoa riêng. Bấm vào nhóm bạn cần để xem toàn bộ mẫu kèm giá.</p>
+    </div>
+    <div class="grid cols-4" data-categories data-reveal></div>
+  </div>
+</section>
+
+<!-- ============ HOA BÓ ============ -->
+<section class="section section--tight">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Hoa bó</span>
+      <h2>Hoa bó tặng người thương</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="grid cols-4" data-products="hoa-bo" data-limit="8" data-reveal></div>
+    <div style="text-align:center;margin-top:2.4rem">
+      <a class="btn btn--ghost" href="danh-muc.html?cat=hoa-bo">Xem tất cả hoa bó <span data-icon="arrow" style="display:grid;width:17px"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GIỎ HOA ============ -->
+<section class="section section--tight">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Giỏ hoa</span>
+      <h2>Giỏ hoa tươi cắm sẵn</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="grid cols-4" data-products="gio-hoa" data-limit="8" data-reveal></div>
+    <div style="text-align:center;margin-top:2.4rem">
+      <a class="btn btn--ghost" href="danh-muc.html?cat=gio-hoa">Xem tất cả giỏ hoa <span data-icon="arrow" style="display:grid;width:17px"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<section class="section section--tight">
+  <div class="container">
+    <div class="cta-band" data-reveal>
+      <div class="cta-inner">
+        <div>
+          <h2>Chưa biết chọn mẫu nào?</h2>
+          <p>Gọi hoặc nhắn Zalo, chúng tôi gợi ý mẫu phù hợp và báo giá trong 5 phút. Nhận đặt gấp, giao trong 90 phút nội thành.</p>
+        </div>
+        <div class="cta-boxes">
+          <a class="cta-box" data-href="tel" href="#">
+            <small>Gọi đặt hoa ngay</small>
+            <strong data-shop="phone">0968 551 321</strong>
+          </a>
+          <a class="cta-box" data-href="zalo" href="#">
+            <small>Nhắn tin Zalo</small>
+            <strong data-shop="zaloLabel">zalo.me/0968551321</strong>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KHAI TRƯƠNG ============ -->
+<section class="section section--tight">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Khai trương</span>
+      <h2>Kệ hoa chúc mừng khai trương</h2>
+      <div class="divider"></div>
+      <p>Kệ dựng sẵn tại địa chỉ nhận, bảng chữ in theo đúng nội dung bạn gửi.</p>
+    </div>
+    <div class="grid cols-4" data-products="hoa-khai-truong" data-limit="8" data-reveal></div>
+    <div style="text-align:center;margin-top:2.4rem">
+      <a class="btn btn--ghost" href="danh-muc.html?cat=hoa-khai-truong">Xem tất cả hoa khai trương <span data-icon="arrow" style="display:grid;width:17px"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOA VIẾNG ============ -->
+<section class="section section--tight">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Chia buồn</span>
+      <h2>Hoa viếng trang nghiêm</h2>
+      <div class="divider"></div>
+      <p>Nhận đơn cả ngoài giờ, băng chữ chia buồn viết theo yêu cầu, giao đúng giờ tang lễ.</p>
+    </div>
+    <div class="grid cols-4" data-products="hoa-vieng" data-limit="8" data-reveal></div>
+    <div style="text-align:center;margin-top:2.4rem">
+      <a class="btn btn--ghost" href="danh-muc.html?cat=hoa-vieng">Xem tất cả hoa viếng <span data-icon="arrow" style="display:grid;width:17px"></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUY TRÌNH ============ -->
+<section class="section" id="quy-trinh" style="background:var(--bg-soft)">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Đặt hoa dễ như nhắn tin</span>
+      <h2>Ba bước là hoa tới tay người nhận</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="steps">
+      <div class="step" data-reveal>
+        <div class="num">1</div>
+        <h3>Chọn mẫu hoa</h3>
+        <p>Xem ảnh thật từng mẫu trên website hoặc gửi ảnh mẫu bạn thích qua Zalo.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="num">2</div>
+        <h3>Chốt đơn &amp; thanh toán</h3>
+        <p>Nhân viên xác nhận mẫu, giá và khung giờ giao. Chuyển khoản hoặc trả khi nhận.</p>
+      </div>
+      <div class="step" data-reveal>
+        <div class="num">3</div>
+        <h3>Nhận ảnh &amp; giao hoa</h3>
+        <p>Chúng tôi gửi ảnh bó hoa thật để bạn duyệt, giao đúng giờ và báo lại khi hoàn tất.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CẢM NHẬN ============ -->
+<section class="section section--tight">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Khách hàng nói gì</span>
+      <h2>1.200+ đơn hoa đã trao đi</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="reviews" data-reviews data-reveal></div>
+  </div>
+</section>
+
+<!-- ============ ĐẶT NHANH + FAQ ============ -->
+<section class="section" id="lien-he">
+  <div class="container grid cols-2" style="align-items:start;gap:clamp(1.5rem,4vw,3.5rem)">
+    <div data-reveal>
+      <span class="eyebrow">Đặt nhanh</span>
+      <h2 style="margin-bottom:.7rem">Để lại yêu cầu, chúng tôi gọi lại trong 5 phút</h2>
+      <p style="color:var(--text-soft);margin-bottom:1.6rem">Không chắc chọn mẫu nào? Cho chúng tôi biết dịp và ngân sách, nhân viên sẽ gợi ý 3 mẫu phù hợp nhất.</p>
+      <form class="order-box grid" id="quickOrder" style="gap:1rem">
+        <div class="grid cols-2" style="gap:1rem">
+          <div class="field"><label for="f-name">Tên của bạn</label><input id="f-name" name="name" required placeholder="Nguyễn Văn A"></div>
+          <div class="field"><label for="f-phone">Số điện thoại</label><input id="f-phone" name="phone" type="tel" required placeholder="09xx xxx xxx"></div>
+        </div>
+        <div class="grid cols-2" style="gap:1rem">
+          <div class="field">
+            <label for="f-type">Loại hoa</label>
+            <select id="f-type" name="type">
+              <option>Hoa bó</option><option>Giỏ hoa</option><option>Kệ khai trương</option><option>Hoa viếng</option><option>Chưa rõ, cần tư vấn</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-budget">Ngân sách</label>
+            <select id="f-budget" name="budget">
+              <option>Dưới 500.000 ₫</option><option>500.000 – 1.000.000 ₫</option><option>1.000.000 – 2.000.000 ₫</option><option>Trên 2.000.000 ₫</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="f-time">Thời gian cần giao</label><input id="f-time" name="time" placeholder="VD: 15h hôm nay, hoặc sáng mai"></div>
+        <div class="field"><label for="f-note">Ghi chú / nội dung thiệp</label><textarea id="f-note" name="note" placeholder="Chúc mừng sinh nhật em yêu…"></textarea></div>
+        <button class="btn btn--block btn--lg" type="submit"><span data-icon="chat" style="display:grid;width:18px"></span> Gửi yêu cầu qua Zalo</button>
+        <p class="form-note">Đây là website mẫu — bấm gửi sẽ copy nội dung và mở Zalo để bạn dán vào.</p>
+      </form>
+    </div>
+
+    <div data-reveal id="faq">
+      <span class="eyebrow">Giải đáp</span>
+      <h2 style="margin-bottom:1.6rem">Câu hỏi thường gặp</h2>
+      <div class="faq" data-faq></div>
+      <div class="order-box" style="margin-top:1.4rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap">
+        <span class="ci" style="width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--rose-50);color:var(--brand)" data-icon="phone"></span>
+        <div style="flex:1;min-width:180px">
+          <strong style="display:block">Còn thắc mắc khác?</strong>
+          <small style="color:var(--text-soft)">Gọi trực tiếp, có nhân viên trực từ 07:00 – 21:00.</small>
+        </div>
+        <a class="btn" data-href="tel" href="#"><span data-shop="phone">0968 551 321</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="foot-about">
+        <a class="logo" href="index.html">
+          <svg class="logo-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <path d="M24 30c0 8 3 14 3 14s-9-1-12-6" stroke="#5F9070" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M27 34c4-5 10-6 10-6s-1 6-5 8-5-2-5-2z" fill="#7FA88A"/>
+            <ellipse cx="24" cy="14" rx="6.4" ry="9" fill="#FBA5C4"/>
+            <ellipse cx="24" cy="14" rx="6.4" ry="9" fill="#F2749F" transform="rotate(60 24 14)"/>
+            <ellipse cx="24" cy="14" rx="6.4" ry="9" fill="#FFCEDF" transform="rotate(120 24 14)"/>
+            <circle cx="24" cy="14" r="3.2" fill="#FFD166"/>
+          </svg>
+          <span class="logo-text">Hoa Tươi<span>Điện hoa toàn quốc</span></span>
+        </a>
+        <p>Tiệm hoa tươi chuyên nhận đặt hoa bó, giỏ hoa, kệ khai trương và hoa viếng. Hoa nhập mỗi sáng, cắm theo đơn, gửi ảnh thành phẩm trước khi giao.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><span data-icon="fb" style="display:grid"></span></a>
+          <a href="#" aria-label="Instagram"><span data-icon="ig" style="display:grid"></span></a>
+          <a data-href="zalo" href="#" aria-label="Zalo"><span data-icon="zalo" style="display:grid"></span></a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Danh mục hoa</h4>
+        <ul>
+          <li><a href="danh-muc.html?cat=hoa-bo"><span data-icon="chevron"></span> Hoa bó</a></li>
+          <li><a href="danh-muc.html?cat=gio-hoa"><span data-icon="chevron"></span> Giỏ hoa</a></li>
+          <li><a href="danh-muc.html?cat=hoa-khai-truong"><span data-icon="chevron"></span> Hoa khai trương</a></li>
+          <li><a href="danh-muc.html?cat=hoa-vieng"><span data-icon="chevron"></span> Hoa viếng</a></li>
+          <li><a href="danh-muc.html"><span data-icon="chevron"></span> Tất cả mẫu hoa</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Hỗ trợ khách hàng</h4>
+        <ul>
+          <li><a href="#quy-trinh"><span data-icon="chevron"></span> Hướng dẫn đặt hoa</a></li>
+          <li><a href="#faq"><span data-icon="chevron"></span> Chính sách giao hoa</a></li>
+          <li><a href="#faq"><span data-icon="chevron"></span> Chính sách đổi trả</a></li>
+          <li><a href="#faq"><span data-icon="chevron"></span> Câu hỏi thường gặp</a></li>
+          <li><a href="#lien-he"><span data-icon="chevron"></span> Liên hệ &amp; tư vấn</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Liên hệ đặt hoa</h4>
+        <ul class="foot-contact">
+          <li><span class="ic" data-icon="phone"></span><span>Hotline đặt hoa<strong data-shop="phone">0968 551 321</strong></span></li>
+          <li><span class="ic" data-icon="chat"></span><span>Zalo<strong data-shop="zaloLabel">zalo.me/0968551321</strong></span></li>
+          <li><span class="ic" data-icon="pin"></span><span data-shop="address">136 Hồ Tùng Mậu, Phường Phú Diễn, Hà Nội</span></li>
+          <li><span class="ic" data-icon="clock"></span><span data-shop="hours">07:00 – 21:00 tất cả các ngày</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <p>© 2026 Hoa Tươi – Điện hoa tươi toàn quốc – Hotline <strong style="color:var(--brand)" data-shop="phone">0968 551 321</strong></p>
+      <p class="demo">Website mẫu phục vụ mục đích trình bày giao diện — thông tin liên hệ và giá chỉ là ví dụ.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/art.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+  /* Ảnh lớn ở khu vực hero */
+  (function () {
+    var host = document.getElementById('heroArt');
+    if (!host) return;
+    host.innerHTML = flowerArt('bo', PALETTES[0], 'hero-main') +
+      '<img src="assets/img/hero.jpg" alt="Bó hoa tươi" onerror="this.remove()">';
+  })();
+</script>
+</body>
+</html>
